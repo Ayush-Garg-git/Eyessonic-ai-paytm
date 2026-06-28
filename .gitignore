@@ -1,0 +1,25 @@
+# Python virtual environments
+venv/
+venv2/
+ENV/
+env/
+.env
+
+# PyC and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large files
+*.pt
+*.exe
+*.dll
+
+# IDEs
+.idea/
+.vscode/
+
+# Other
+walkthrough.md.resolved
+Vibora/
